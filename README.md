@@ -1,3 +1,5 @@
+![Banner de Taylor Coaquira](banner.png)
+
 # 👋 Hola, soy Taylor Coaquira
 
 ### 🎓 Estudiante de Ingeniería de Sistemas  💻 
